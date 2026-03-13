@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SALAH STORE</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#0b0f1a;
+color:#fff;
+}
+
+/* الهيدر */
+
+header{
+text-align:center;
+padding:40px 10px;
+background:#111a2e;
+}
+
+/* شعار متحرك */
+
+.logo{
+width:140px;
+margin:auto;
+display:block;
+margin-bottom:10px;
+animation:logoMove 2s ease-in-out infinite alternate;
+}
+
+@keyframes logoMove{
+0%{
+transform:scale(0.9);
+opacity:0.7;
+}
+100%{
+transform:scale(1.08);
+opacity:1;
+}
+}
+
+header h1{
+margin:5px 0;
+font-size:28px;
+letter-spacing:2px;
+}
+
+header p{
+color:#8fb3ff;
+}
+
+/* القائمة */
+
+nav{
+display:flex;
+justify-content:center;
+background:#16213e;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+padding:14px 20px;
+font-weight:bold;
+}
+
+nav a:hover{
+background:#0f3460;
+}
+
+/* المنتجات */
+
+section{
+padding:25px;
+}
+
+.products{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+justify-content:center;
+}
+
+.product{
+background:#111a2e;
+border-radius:12px;
+width:160px;
+text-align:center;
+padding:12px;
+box-shadow:0 0 10px rgba(0,0,0,0.4);
+}
+
+.product img{
+width:100%;
+border-radius:10px;
+}
+
+.product h3{
+font-size:16px;
+margin:8px 0;
+}
+
+.product p{
+font-size:14px;
+color:#ccc;
+}
+
+.btn{
+display:block;
+margin:6px 0;
+padding:8px;
+background:#1e88e5;
+color:white;
+text-decoration:none;
+border-radius:6px;
+}
+
+.btn:hover{
+background:#1565c0;
+}
+
+/* التواصل */
+
+.contact{
+text-align:center;
+background:#16213e;
+padding:30px;
+}
+
+footer{
+text-align:center;
+padding:10px;
+font-size:12px;
+color:#aaa;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<img src="logo.png" class="logo">
+
+<h1>SALAH STORE</h1>
+
+<p> مرحبا بكم في عالم الهواتف... حيث تلتقي التقنيه بالثقة </p>
+</p>كل ما يحتاجه هاتفك في مكان واحد </p>
+
+</header>
+
+<nav>
+<a href="#products">المنتجات</a>
+<a href="#contact">تواصل معنا</a>
+</nav>
+
+<section id="products">
+
+<h2 style="text-align:center">منتجاتنا</h2>
+
+<div class="products">
+
+<div class="product">
+<img src="https://i.imgur.com/3z8hN0J.jpg">
+<h3>Samsung Phone</h3>
+<p>سعر مميز</p>
+<a class="btn" href="https://wa.me/20123456789">واتساب</a>
+</div>
+
+<div class="product">
+<img src="https://i.imgur.com/2hXh5Tt.jpg">
+<h3>Huawei Phone</h3>
+<p>جودة عالية</p>
+<a class="btn" href="https://wa.me/201102344937">واتساب</a>
+</div>
+
+<div class="product">
+<img src="https://i.imgur.com/dOYJZcD.jpg">
+<h3>Wireless Earbuds</h3>
+<p>صوت واضح</p>
+<a class="btn" href="https://wa.me/201102344937">واتساب</a>
+</div>
+
+<div class="product">
+<img src="https://i.imgur.com/ZD5V1bw.jpg">
+<h3>Fast Charger</h3>
+<p>شحن سريع</p>
+<a class="btn" href="https://wa.me/201102344937">واتساب</a>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2>تواصل معنا</h2>
+
+<p>📞 الهاتف: 201102344937</p>
+
+<p>💬 واتساب:  
+<a style="color:#4da6ff" href="https://wa.me/201102344937">
+اضغط هنا
+</a>
+</p>
+
+</section>
+
+<footer>
+
+© 2026 SALAH STORE
+
+</footer>
+
+</body>
+</html>
